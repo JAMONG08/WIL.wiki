@@ -1,6 +1,4 @@
-# WEEK 5 파이썬 탐색기반설계
-
-
+# WEEK 6 브루트 포스
 문제집 : [브루트 포스](https://www.acmicpc.net/step/22)
 <br/><br/>
 공통문제 
