@@ -6,8 +6,7 @@
 공통문제 
 7568	덩치 [덩치](https://www.acmicpc.net/problem/7568)
 --
-
-<br/><br/>
+<br/>
 
 🍊
 2231	[블랙잭](https://www.acmicpc.net/problem/2798)
