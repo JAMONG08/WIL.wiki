@@ -1,19 +1,19 @@
 # WEEK 7
-문제집 : []()
+문제집 : [자료구조](https://www.acmicpc.net/problemset?sort=ac_desc&algo=175)
 <br/><br/>
 공통문제 
-7568	덩치 [덩치](https://www.acmicpc.net/problem/7568)
+10845	[큐](https://www.acmicpc.net/problem/10845)
 --
 <br/>
 
 🍊
-2231	[블랙잭](https://www.acmicpc.net/problem/2798)
+1158	[요새푸스 문제](https://www.acmicpc.net/problem/1158)
 
 🍇
-2798	[분해합](https://www.acmicpc.net/problem/2231)
+10773	[제로](https://www.acmicpc.net/problem/10773)
 
 🥝
-2651	[영화감독 숌](https://www.acmicpc.net/problem/1436) 
+10828	[스택](https://www.acmicpc.net/problem/10828) 
 
 🍉
-2748	[체스판 다시 칠하기](https://www.acmicpc.net/problem/1018)
+1764	[듣보잡](https://www.acmicpc.net/problem/1764)
