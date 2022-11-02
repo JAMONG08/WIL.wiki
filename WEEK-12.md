@@ -1,7 +1,5 @@
 # WEEK 12
-자유롭게 코테 공부하세요~
-<br/>
-[자료구조 문제집](https://www.acmicpc.net/problemset?sort=ac_desc&algo=175)
+자유롭게 코테 공부하세요~ [자료구조 문제집](https://www.acmicpc.net/problemset?sort=ac_desc&algo=175)
 <br/><br/>
 
 🍊 NAS 서버란?
