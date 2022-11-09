@@ -1,1 +1,11 @@
-WEEK 13
+# WEEK 13
+자유롭게 코테 공부하세요~ [자료구조 문제집](https://www.acmicpc.net/problemset?sort=ac_desc&algo=175)
+<br/><br/>
+
+🍊 
+<br/><br/>
+🍇 
+<br/><br/>
+🥝 GIT 기초(클론.. 브런치..)
+<br/><br/>
+🍉 
