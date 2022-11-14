@@ -2,7 +2,7 @@
 자유롭게 코테 공부하세요~ [자료구조 문제집](https://www.acmicpc.net/problemset?sort=ac_desc&algo=175)
 <br/><br/>
 
-🍊 
+🍊 SSL이란?
 <br/><br/>
 🍇 
 <br/><br/>
