@@ -6,6 +6,6 @@
 <br/><br/>
 🍇 RESTful API의 의미와 설계규칙
 <br/><br/>
-🥝 GIT실전편 
+🥝 서버리부팅
 <br/><br/>
 🍉 postgres, mysql 등 DB차이점 
